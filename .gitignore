@@ -1,0 +1,43 @@
+﻿# Environment & Config
+.env
+.env.local
+.env.production
+.env.testing
+*.env
+
+# Dependencies
+/node_modules
+/vendor
+
+# Laravel specific
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*.log
+/public/storage
+/storage/app/public/*
+!storage/app/public/.gitkeep
+bootstrap/cache/*.php
+
+# Logs
+*.log
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.cache
+*.map
+
+# Testing
+coverage/
+.phpunit.result.cache
+
+# Temporary files
+*.tmp
+.cache/
